@@ -1,66 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Character encoding -->
-  <meta charset="UTF-8">
-
-  <!-- Viewport for responsive design -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Page title -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Delicious Pancake Recipe</title>
+
+  <!-- Internal CSS -->
+  <style>
+    /* Universal selector: reset & base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    /* Element selectors */
+    h1 {
+      font-size: 2.2em;
+      text-align: center;
+      color: white;
+    }
+
+    p {
+      line-height: 1.6;
+      color: #333;
+    }
+
+    div {
+      margin: 1rem 0;
+    }
+
+    /* Class selector */
+    .highlight {
+      background-color: #fff7d1;
+      border-left: 4px solid orange;
+      padding: 10px;
+    }
+
+    /* ID selector */
+    #main-content {
+      padding: 20px;
+      background-color: #fafafa;
+    }
+
+    /* Attribute selector example */
+    [type="text"] {
+      border: 2px solid #ccc;
+      padding: 8px;
+      border-radius: 5px;
+      width: 100%;
+      max-width: 300px;
+    }
+  </style>
 </head>
+
 <body>
-  <!-- Header: main title of the page -->
   <header>
-    <h1>Delicious Pancake Recipe</h1>
+    <h1 style="text-shadow: 2px 2px 5px #000;">Delicious Pancake Recipe</h1> <!-- Inline CSS -->
   </header>
 
-  <!-- Navigation Menu -->
   <nav>
     <ul>
-      <li><a href="#home">Home</a></li>
-      <li><a href="#recipes">Recipes</a></li>
+      <li><a href="#ingredients">Ingredients</a></li>
+      <li><a href="#instructions">Instructions</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
 
-  <!-- Main Content -->
-  <main>
-    <!-- Article: specific recipe content -->
-    <article>
-      <header>
-        <h2>Classic Pancakes</h2>
-      </header>
+  <main id="main-content">
+    <div class="content-container">
+      <article>
+        <section id="ingredients">
+          <h2>Ingredients</h2>
+          <ul>
+            <li>1 cup all-purpose flour</li>
+            <li>2 tbsp sugar</li>
+            <li>2 tsp baking powder</li>
+            <li>1 cup milk</li>
+            <li>1 egg</li>
+            <li>2 tbsp melted butter</li>
+          </ul>
+        </section>
 
-      <!-- Section: Ingredients -->
-      <section>
-        <h3>Ingredients</h3>
-        <ul>
-          <li>1 cup all-purpose flour</li>
-          <li>2 tablespoons sugar</li>
-          <li>2 teaspoons baking powder</li>
-          <li>1/2 teaspoon salt</li>
-          <li>1 cup milk</li>
-          <li>1 egg</li>
-          <li>2 tablespoons melted butter</li>
-        </ul>
-      </section>
+        <section id="instructions">
+          <h2>Instructions</h2>
+          <ol>
+            <li>Mix all dry ingredients in a bowl.</li>
+            <li>Whisk wet ingredients separately.</li>
+            <li>Combine and stir until smooth.</li>
+            <li>Cook on a greased pan until golden brown.</li>
+          </ol>
+        </section>
+      </article>
 
-      <!-- Section: Instructions -->
-      <section>
-        <h3>Instructions</h3>
-        <ol>
-          <li>Mix all dry ingredients in a bowl.</li>
-          <li>Whisk wet ingredients separately.</li>
-          <li>Combine and stir until smooth.</li>
-          <li>Cook on a greased pan until golden brown.</li>
-        </ol>
-      </section>
-    </article>
+      <aside class="highlight">
+        <h3>Cooking Tip</h3>
+        <p>Add a few drops of vanilla essence for an extra touch of sweetness!</p>
+      </aside>
+    </div>
+
+    <section id="contact">
+      <h2>Feedback</h2>
+      <form>
+        <label for="name">Your Name:</label><br />
+        <input type="text" id="name" name="name" placeholder="Enter your name" />
+      </form>
+    </section>
   </main>
 
-  <!-- Footer: copyright info -->
   <footer>
     <p>&copy; 2025 Pancake Paradise. All rights reserved.</p>
   </footer>
