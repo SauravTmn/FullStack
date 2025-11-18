@@ -1,1 +1,314 @@
-{}
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "index.html",
+			"settings":
+			{
+				"buffer_size": 2656,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			},
+			"undo_stack":
+			[
+				[
+					7,
+					1,
+					"paste",
+					null,
+					"AQAAAAAAAAAAAAAADwAAAAAAAAAAAAAA",
+					"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					8,
+					1,
+					"insert",
+					{
+						"characters": "\n"
+					},
+					"AQAAAA8AAAAAAAAAEAAAAAAAAAAAAAAA",
+					"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAPAAAAAAAAAA8AAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					13,
+					1,
+					"paste",
+					null,
+					"AQAAABAAAAAAAAAAgAYAAAAAAAAAAAAA",
+					"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAQAAAAAAAAABAAAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					16,
+					15,
+					"left_delete",
+					null,
+					"DwAAAB4AAAAAAAAAHgAAAAAAAAABAAAAPh0AAAAAAAAAHQAAAAAAAAABAAAAbBwAAAAAAAAAHAAAAAAAAAABAAAAbRsAAAAAAAAAGwAAAAAAAAABAAAAdBoAAAAAAAAAGgAAAAAAAAABAAAAaBkAAAAAAAAAGQAAAAAAAAABAAAAIBgAAAAAAAAAGAAAAAAAAAABAAAARRcAAAAAAAAAFwAAAAAAAAABAAAAUBYAAAAAAAAAFgAAAAAAAAABAAAAWRUAAAAAAAAAFQAAAAAAAAABAAAAVBQAAAAAAAAAFAAAAAAAAAABAAAAQxMAAAAAAAAAEwAAAAAAAAABAAAATxIAAAAAAAAAEgAAAAAAAAABAAAARBEAAAAAAAAAEQAAAAAAAAABAAAAIRAAAAAAAAAAEAAAAAAAAAABAAAAPA",
+					"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAfAAAAAAAAAB8AAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					17,
+					1,
+					"left_delete",
+					null,
+					"AQAAAA8AAAAAAAAADwAAAAAAAAABAAAACg",
+					"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAQAAAAAAAAABAAAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					22,
+					1,
+					"insert",
+					{
+						"characters": "\n"
+					},
+					"AQAAABMBAAAAAAAAFgEAAAAAAAAAAAAA",
+					"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAATAQAAAAAAABMBAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					23,
+					1,
+					"paste",
+					null,
+					"AQAAABYBAAAAAAAAfQQAAAAAAAAAAAAA",
+					"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAWAQAAAAAAABYBAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					28,
+					4,
+					"left_delete",
+					null,
+					"BAAAADoEAAAAAAAAOgQAAAAAAABDAAAAIDwhLS0gRXh0ZXJuYWwgQ1NTIC0tPgogIDxsaW5rIHJlbD0ic3R5bGVzaGVldCIgaHJlZj0ic3R5bGUuY3NzIiAvPjkEAAAAAAAAOQQAAAAAAAABAAAAIDgEAAAAAAAAOAQAAAAAAAABAAAACjcEAAAAAAAANwQAAAAAAAABAAAACg",
+					"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAB9BAAAAAAAADoEAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					30,
+					1,
+					"paste",
+					null,
+					"AQAAAAAAAAAAAAAA7gkAAAAAAACUCQAAPCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+CiAgPCEtLSBDaGFyYWN0ZXIgZW5jb2RpbmcgLS0+CiAgPG1ldGEgY2hhcnNldD0iVVRGLTgiPgoKICA8IS0tIFZpZXdwb3J0IGZvciByZXNwb25zaXZlIGRlc2lnbiAtLT4KICA8bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEuMCI+CgogIDwhLS0gUGFnZSB0aXRsZSAtLT4KICA8dGl0bGU+RGVsaWNpb3VzIFBhbmNha2UgUmVjaXBlPC90aXRsZT4KICA8IS0tIEludGVybmFsIENTUyAtLT4KICA8c3R5bGU+CiAgICAvKiBVbml2ZXJzYWwgc2VsZWN0b3I6IHJlc2V0ICYgYmFzZSBzdHlsZXMgKi8KICAgICogewogICAgICBtYXJnaW46IDA7CiAgICAgIHBhZGRpbmc6IDA7CiAgICAgIGJveC1zaXppbmc6IGJvcmRlci1ib3g7CiAgICAgIGZvbnQtZmFtaWx5OiBBcmlhbCwgc2Fucy1zZXJpZjsKICAgIH0KCiAgICAvKiBFbGVtZW50IHNlbGVjdG9ycyAqLwogICAgaDEgewogICAgICBmb250LXNpemU6IDJlbTsKICAgICAgdGV4dC1hbGlnbjogY2VudGVyOwogICAgICBjb2xvcjogd2hpdGU7CiAgICB9CgogICAgcCB7CiAgICAgIGxpbmUtaGVpZ2h0OiAxLjY7CiAgICAgIGNvbG9yOiAjMzMzOwogICAgfQoKICAgIGRpdiB7CiAgICAgIG1hcmdpbjogMXJlbSAwOwogICAgfQoKICAgIC8qIENsYXNzIHNlbGVjdG9yICovCiAgICAuaGlnaGxpZ2h0IHsKICAgICAgYmFja2dyb3VuZC1jb2xvcjogI2ZmZjdkMTsKICAgICAgYm9yZGVyLWxlZnQ6IDRweCBzb2xpZCBvcmFuZ2U7CiAgICAgIHBhZGRpbmc6IDEwcHg7CiAgICB9CgogICAgLyogSUQgc2VsZWN0b3IgKi8KICAgICNtYWluLWNvbnRlbnQgewogICAgICBwYWRkaW5nOiAyMHB4OwogICAgICBiYWNrZ3JvdW5kLWNvbG9yOiAjZmFmYWZhOwogICAgfQoKICAgIC8qIEF0dHJpYnV0ZSBzZWxlY3RvciBleGFtcGxlICovCiAgICBbdHlwZT0idGV4dCJdIHsKICAgICAgYm9yZGVyOiAycHggc29saWQgI2NjYzsKICAgICAgcGFkZGluZzogNXB4OwogICAgICBib3JkZXItcmFkaXVzOiA1cHg7CiAgICB9CiAgPC9zdHlsZT4KPC9oZWFkPgo8Ym9keT4KICA8IS0tIEhlYWRlcjogbWFpbiB0aXRsZSBvZiB0aGUgcGFnZSAtLT4KICA8aGVhZGVyPgogICAgPGgxPkRlbGljaW91cyBQYW5jYWtlIFJlY2lwZTwvaDE+CiAgPC9oZWFkZXI+CgogIDwhLS0gTmF2aWdhdGlvbiBNZW51IC0tPgogIDxuYXY+CiAgICA8dWw+CiAgICAgIDxsaT48YSBocmVmPSIjaG9tZSI+SG9tZTwvYT48L2xpPgogICAgICA8bGk+PGEgaHJlZj0iI3JlY2lwZXMiPlJlY2lwZXM8L2E+PC9saT4KICAgICAgPGxpPjxhIGhyZWY9IiNjb250YWN0Ij5Db250YWN0PC9hPjwvbGk+CiAgICA8L3VsPgogIDwvbmF2PgoKICA8IS0tIE1haW4gQ29udGVudCAtLT4KICA8bWFpbj4KICAgIDwhLS0gQXJ0aWNsZTogc3BlY2lmaWMgcmVjaXBlIGNvbnRlbnQgLS0+CiAgICA8YXJ0aWNsZT4KICAgICAgPGhlYWRlcj4KICAgICAgICA8aDI+Q2xhc3NpYyBQYW5jYWtlczwvaDI+CiAgICAgIDwvaGVhZGVyPgoKICAgICAgPCEtLSBTZWN0aW9uOiBJbmdyZWRpZW50cyAtLT4KICAgICAgPHNlY3Rpb24+CiAgICAgICAgPGgzPkluZ3JlZGllbnRzPC9oMz4KICAgICAgICA8dWw+CiAgICAgICAgICA8bGk+MSBjdXAgYWxsLXB1cnBvc2UgZmxvdXI8L2xpPgogICAgICAgICAgPGxpPjIgdGFibGVzcG9vbnMgc3VnYXI8L2xpPgogICAgICAgICAgPGxpPjIgdGVhc3Bvb25zIGJha2luZyBwb3dkZXI8L2xpPgogICAgICAgICAgPGxpPjEvMiB0ZWFzcG9vbiBzYWx0PC9saT4KICAgICAgICAgIDxsaT4xIGN1cCBtaWxrPC9saT4KICAgICAgICAgIDxsaT4xIGVnZzwvbGk+CiAgICAgICAgICA8bGk+MiB0YWJsZXNwb29ucyBtZWx0ZWQgYnV0dGVyPC9saT4KICAgICAgICA8L3VsPgogICAgICA8L3NlY3Rpb24+CgogICAgICA8IS0tIFNlY3Rpb246IEluc3RydWN0aW9ucyAtLT4KICAgICAgPHNlY3Rpb24+CiAgICAgICAgPGgzPkluc3RydWN0aW9uczwvaDM+CiAgICAgICAgPG9sPgogICAgICAgICAgPGxpPk1peCBhbGwgZHJ5IGluZ3JlZGllbnRzIGluIGEgYm93bC48L2xpPgogICAgICAgICAgPGxpPldoaXNrIHdldCBpbmdyZWRpZW50cyBzZXBhcmF0ZWx5LjwvbGk+CiAgICAgICAgICA8bGk+Q29tYmluZSBhbmQgc3RpciB1bnRpbCBzbW9vdGguPC9saT4KICAgICAgICAgIDxsaT5Db29rIG9uIGEgZ3JlYXNlZCBwYW4gdW50aWwgZ29sZGVuIGJyb3duLjwvbGk+CiAgICAgICAgPC9vbD4KICAgICAgPC9zZWN0aW9uPgogICAgPC9hcnRpY2xlPgogIDwvbWFpbj4KCiAgPCEtLSBGb290ZXI6IGNvcHlyaWdodCBpbmZvIC0tPgogIDxmb290ZXI+CiAgICA8cD4mY29weTsgMjAyNSBQYW5jYWtlIFBhcmFkaXNlLiBBbGwgcmlnaHRzIHJlc2VydmVkLjwvcD4KICA8L2Zvb3Rlcj4KPC9ib2R5Pgo8L2h0bWw+Cg",
+					"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAJQJAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					33,
+					5,
+					"left_delete",
+					null,
+					"BQAAAOADAAAAAAAA4AMAAAAAAABCAAAAPCEtLSBFeHRlcm5hbCBDU1MgLS0+CiAgPGxpbmsgcmVsPSJzdHlsZXNoZWV0IiBocmVmPSJzdHlsZS5jc3MiIC8+3wMAAAAAAADfAwAAAAAAAAEAAAAg3gMAAAAAAADeAwAAAAAAAAEAAAAg3QMAAAAAAADdAwAAAAAAAAEAAAAK3AMAAAAAAADcAwAAAAAAAAEAAAAK",
+					"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAiBAAAAAAAAOADAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					37,
+					1,
+					"paste",
+					null,
+					"AQAAAAAAAAAAAAAApgoAAAAAAACoCQAAPCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+CiAgPG1ldGEgY2hhcnNldD0iVVRGLTgiIC8+CiAgPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xLjAiIC8+CiAgPHRpdGxlPkRlbGljaW91cyBQYW5jYWtlIFJlY2lwZTwvdGl0bGU+CgogIDwhLS0gSW50ZXJuYWwgQ1NTIC0tPgogIDxzdHlsZT4KICAgIC8qIFVuaXZlcnNhbCBzZWxlY3RvcjogcmVzZXQgJiBiYXNlIHN0eWxlcyAqLwogICAgKiB7CiAgICAgIG1hcmdpbjogMDsKICAgICAgcGFkZGluZzogMDsKICAgICAgYm94LXNpemluZzogYm9yZGVyLWJveDsKICAgICAgZm9udC1mYW1pbHk6IEFyaWFsLCBzYW5zLXNlcmlmOwogICAgfQoKICAgIC8qIEVsZW1lbnQgc2VsZWN0b3JzICovCiAgICBoMSB7CiAgICAgIGZvbnQtc2l6ZTogMmVtOwogICAgICB0ZXh0LWFsaWduOiBjZW50ZXI7CiAgICAgIGNvbG9yOiB3aGl0ZTsKICAgIH0KCiAgICBwIHsKICAgICAgbGluZS1oZWlnaHQ6IDEuNjsKICAgICAgY29sb3I6ICMzMzM7CiAgICB9CgogICAgZGl2IHsKICAgICAgbWFyZ2luOiAxcmVtIDA7CiAgICB9CgogICAgLyogQ2xhc3Mgc2VsZWN0b3IgKi8KICAgIC5oaWdobGlnaHQgewogICAgICBiYWNrZ3JvdW5kLWNvbG9yOiAjZmZmN2QxOwogICAgICBib3JkZXItbGVmdDogNHB4IHNvbGlkIG9yYW5nZTsKICAgICAgcGFkZGluZzogMTBweDsKICAgIH0KCiAgICAvKiBJRCBzZWxlY3RvciAqLwogICAgI21haW4tY29udGVudCB7CiAgICAgIHBhZGRpbmc6IDIwcHg7CiAgICAgIGJhY2tncm91bmQtY29sb3I6ICNmYWZhZmE7CiAgICB9CgogICAgLyogQXR0cmlidXRlIHNlbGVjdG9yIGV4YW1wbGUgKi8KICAgIFt0eXBlPSJ0ZXh0Il0gewogICAgICBib3JkZXI6IDJweCBzb2xpZCAjY2NjOwogICAgICBwYWRkaW5nOiA1cHg7CiAgICAgIGJvcmRlci1yYWRpdXM6IDVweDsKICAgIH0KICA8L3N0eWxlPgo8L2hlYWQ+Cgo8Ym9keT4KICA8aGVhZGVyPgogICAgPGgxIHN0eWxlPSJ0ZXh0LXNoYWRvdzogMnB4IDJweCA1cHggIzAwMDsiPkRlbGljaW91cyBQYW5jYWtlIFJlY2lwZTwvaDE+IDwhLS0gSW5saW5lIENTUyAtLT4KICA8L2hlYWRlcj4KCiAgPG5hdj4KICAgIDx1bD4KICAgICAgPGxpPjxhIGhyZWY9IiNpbmdyZWRpZW50cyI+SW5ncmVkaWVudHM8L2E+PC9saT4KICAgICAgPGxpPjxhIGhyZWY9IiNpbnN0cnVjdGlvbnMiPkluc3RydWN0aW9uczwvYT48L2xpPgogICAgICA8bGk+PGEgaHJlZj0iI2NvbnRhY3QiPkNvbnRhY3Q8L2E+PC9saT4KICAgIDwvdWw+CiAgPC9uYXY+CgogIDxtYWluIGlkPSJtYWluLWNvbnRlbnQiPgogICAgPGFydGljbGU+CiAgICAgIDxzZWN0aW9uIGlkPSJpbmdyZWRpZW50cyI+CiAgICAgICAgPGgyPkluZ3JlZGllbnRzPC9oMj4KICAgICAgICA8dWw+CiAgICAgICAgICA8bGk+MSBjdXAgYWxsLXB1cnBvc2UgZmxvdXI8L2xpPgogICAgICAgICAgPGxpPjIgdGJzcCBzdWdhcjwvbGk+CiAgICAgICAgICA8bGk+MiB0c3AgYmFraW5nIHBvd2RlcjwvbGk+CiAgICAgICAgICA8bGk+MSBjdXAgbWlsazwvbGk+CiAgICAgICAgICA8bGk+MSBlZ2c8L2xpPgogICAgICAgICAgPGxpPjIgdGJzcCBtZWx0ZWQgYnV0dGVyPC9saT4KICAgICAgICA8L3VsPgogICAgICA8L3NlY3Rpb24+CgogICAgICA8c2VjdGlvbiBpZD0iaW5zdHJ1Y3Rpb25zIj4KICAgICAgICA8aDI+SW5zdHJ1Y3Rpb25zPC9oMj4KICAgICAgICA8b2w+CiAgICAgICAgICA8bGk+TWl4IGFsbCBkcnkgaW5ncmVkaWVudHMgaW4gYSBib3dsLjwvbGk+CiAgICAgICAgICA8bGk+V2hpc2sgd2V0IGluZ3JlZGllbnRzIHNlcGFyYXRlbHkuPC9saT4KICAgICAgICAgIDxsaT5Db21iaW5lIGFuZCBzdGlyIHVudGlsIHNtb290aC48L2xpPgogICAgICAgICAgPGxpPkNvb2sgb24gYSBncmVhc2VkIHBhbiB1bnRpbCBnb2xkZW4gYnJvd24uPC9saT4KICAgICAgICA8L29sPgogICAgICA8L3NlY3Rpb24+CgogICAgICA8ZGl2IGNsYXNzPSJoaWdobGlnaHQiPgogICAgICAgIDxwPlRpcDogQWRkIHZhbmlsbGEgZXNzZW5jZSBmb3IgZXh0cmEgZmxhdm9yITwvcD4KICAgICAgPC9kaXY+CgogICAgICA8c2VjdGlvbiBpZD0iY29udGFjdCI+CiAgICAgICAgPGgyPkZlZWRiYWNrPC9oMj4KICAgICAgICA8Zm9ybT4KICAgICAgICAgIDxsYWJlbCBmb3I9Im5hbWUiPllvdXIgTmFtZTo8L2xhYmVsPjxiciAvPgogICAgICAgICAgPGlucHV0IHR5cGU9InRleHQiIGlkPSJuYW1lIiBuYW1lPSJuYW1lIiBwbGFjZWhvbGRlcj0iRW50ZXIgeW91ciBuYW1lIiAvPgogICAgICAgIDwvZm9ybT4KICAgICAgPC9zZWN0aW9uPgogICAgPC9hcnRpY2xlPgogIDwvbWFpbj4KCiAgPGZvb3Rlcj4KICAgIDxwPiZjb3B5OyAyMDI1IFBhbmNha2UgUGFyYWRpc2UuIEFsbCByaWdodHMgcmVzZXJ2ZWQuPC9wPgogIDwvZm9vdGVyPgo8L2JvZHk+CjwvaHRtbD4K",
+					"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAKgJAAAAAAAAAAAAAAAA8L8"
+				],
+				[
+					40,
+					5,
+					"left_delete",
+					null,
+					"BQAAABEEAAAAAAAAEQQAAAAAAABCAAAAPCEtLSBFeHRlcm5hbCBDU1MgLS0+CiAgPGxpbmsgcmVsPSJzdHlsZXNoZWV0IiBocmVmPSJzdHlsZS5jc3MiIC8+EAQAAAAAAAAQBAAAAAAAAAEAAAAgDwQAAAAAAAAPBAAAAAAAAAEAAAAgDgQAAAAAAAAOBAAAAAAAAAEAAAAKDQQAAAAAAAANBAAAAAAAAAEAAAAK",
+					"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABTBAAAAAAAABEEAAAAAAAAAAAAAAAA8L8"
+				]
+			]
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 131.199996948,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"file_history":
+	[
+		"/C/Users/L E N O V O/Desktop/FullStack/week1/style.css"
+	],
+	"find":
+	{
+		"height": 0.0
+	},
+	"find_in_files":
+	{
+		"height": 0.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "index.html",
+					"selected": true,
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 2656,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								427,
+								427
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/HTML/HTML.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"stack_multiselect": false,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 0.0
+	},
+	"input":
+	{
+		"height": 0.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "index.html.sublime-project",
+	"replace":
+	{
+		"height": 0.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 150.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
